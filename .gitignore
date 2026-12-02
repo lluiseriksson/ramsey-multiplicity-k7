@@ -1,0 +1,8 @@
+/.lake/
+*.olean
+*.ilean
+*.trace
+*.c
+*.o
+axioms.txt
+bench_*.lean

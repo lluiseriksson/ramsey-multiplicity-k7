@@ -1,0 +1,17 @@
+name = "RamseyK7"
+version = "0.1.0"
+keywords = ["math", "combinatorics", "ramsey"]
+defaultTargets = ["RamseyK7"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "RamseyK7"
